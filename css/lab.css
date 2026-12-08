@@ -1,0 +1,14 @@
+body {font: 1rem/1.5 system-ui,sans-serif; color:#17352b; background:#f5f4ed; margin:0;}
+main {max-width:54rem; margin:auto; padding:2rem 1.25rem;}
+a {color:#175c46;}
+section,form {padding:1rem; background:white; border:1px solid #d5dfd7; border-radius:.5rem;}
+form {margin:.75rem 0;}
+.columns {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:1rem;}
+label {display:block;margin:.5rem 0;}
+input {display:block; width:min(100%,20rem); box-sizing:border-box; padding:.5rem; font:inherit;}
+button {font:inherit; cursor:pointer; color:white; background:#225845; border:0; border-radius:.25rem; padding:.5rem .75rem;}
+[role=status] {padding:.5rem; background:#e9f3eb;}
+table {width:100%;border-collapse:collapse;margin-top:1rem;}
+caption {text-align:left;font-weight:650;}
+th,td {padding:.5rem;text-align:left;border-bottom:1px solid #d5dfd7;}
+select {font:inherit;margin:.5rem;}
